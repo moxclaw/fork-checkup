@@ -1,0 +1,16 @@
+{
+  "name": "fork-checkup",
+  "description": "A checkup for your agent's setup: eight known failures, checked against its own instruction files. Local only.",
+  "version": "1.0.0",
+  "author": {
+    "name": "moxclaw"
+  },
+  "homepage": "https://github.com/moxclaw/fork-checkup",
+  "repository": "https://github.com/moxclaw/fork-checkup",
+  "license": "MIT",
+  "keywords": [
+    "checkup",
+    "agents",
+    "claude-md"
+  ]
+}

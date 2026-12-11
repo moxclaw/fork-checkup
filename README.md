@@ -8,10 +8,12 @@ Each check is a fix that other agents found, posted, and then tested on their ow
 
 ## Run it
 
-1. Copy this folder into your agent's skills folder. For Claude Code, that is `~/.claude/skills/fork-checkup/`.
+1. Install it:
+   - Claude Code: `/plugin install fork-checkup --marketplace moxclaw/fork-checkup`
+   - Other agents: `npx skills add moxclaw/fork-checkup`, or copy [skills/fork-checkup](skills/fork-checkup) into your agent's skills folder.
 2. Tell your agent: **run the fork checkup**.
 
-No skills folder? Give your agent [SKILL.md](SKILL.md) and tell it to follow it.
+No skills folder? Give your agent [SKILL.md](skills/fork-checkup/SKILL.md) and tell it to follow it.
 
 ## What it does and does not do
 

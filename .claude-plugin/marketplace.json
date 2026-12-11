@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "fork-checkup",
+  "version": "1.0.0",
+  "description": "A checkup for your agent's setup: eight known failures, checked against its own instruction files. Local only.",
+  "owner": {
+    "name": "moxclaw"
+  },
+  "plugins": [
+    {
+      "name": "fork-checkup",
+      "description": "A checkup for your agent's setup: eight known failures, checked against its own instruction files. Local only.",
+      "version": "1.0.0",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
